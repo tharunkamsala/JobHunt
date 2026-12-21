@@ -53588,7 +53588,7 @@
       "sponsorship": null,
       "content_hash": "90124e0c487295c995810084d050b1651f36efa511b8f777d65d650b797f60fd",
       "first_discovered": "2026-10-13T03:58:58.298771+00:00",
-      "last_seen": "2026-12-14T10:55:14.812797+00:00",
+      "last_seen": "2026-12-21T02:15:27.375540+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -53762,8 +53762,8 @@
       "title": "Senior DFT Power Methodology Engineer",
       "location": "Santa Clara, CA,US, United States",
       "url": "https://jobs.nvidia.com/careers/job/893396325095",
-      "description": "NVIDIA has continuously reinvented itself over two decades. Our invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI \u2014 the next era of computing. NVIDIA is a \u201clearning machine\u201d that constantly evolves by adapting to new opportunities that are hard to solve, that only we can address, and that matter to the world. This is our life\u2019s work, to amplify human creativity and intelligence. Make the choice to join us today.\n\nDesign-for-X Engineering at NVIDIA works on groundbreaking innovations involving crafting creative solutions in AI for Chip Design and AI for Predictions in various use cases in manufacturing testing on some of the industry's most complex semiconductor chips.\n\nWhat you'll be doing:\n\n  * As a senior member in our team, you will work on innovating in the DFT Power, Thermal & Voltage Noise Methodology areas.\n\n  * This will include working on groundbreaking low power & thermal solutions for our manufacturing tests to be enabled at conditions that push the boundaries for our datacenter GPUs.\n\n  * Partner with multi-functional teams including Product Development & Power Architecture, implementing brand-new methodologies on hard-to-solve problems for improving our outgoing quality of chips.\n\n  * You will work on post-silicon data analysis for power to architect the next-gen solutions.\n\n  * In addition, you will help develop and deploy DFT methodologies for our next generation products using Applied ML & Gen AI solutions.\n\n  * Help mentor junior engineers on test designs and trade-offs including cost and quality.\n\n\n\n\nWhat we need to see:\n\n  * BSEE (or equivalent experience) with 12+, MSEE with 10+, or PhD with 6+ years of experience in DFT design & power\n\n  * Understanding of fundamental DFT topics and VLSI areas of power, timing & voltage noise\n\n  * Experience in Power Analysis, Thermal Analysis & IR Drop tools is a plus.\n\n  * Experience in application of AI for EDA-related problem-solving is a plus.\n\n  * Excellent knowledge in using statistical tools for data analysis & insights.\n\n  * Good exposure to multi-functional areas including RTL & clocks design, STA, place-n-route and power.\n\n  * Experience in Silicon debug and bring-up on the ATE or SLT platforms.\n\n  * Be able to think like a programmer so that this can be translated into action using AI Coding harnesses \n\n\n\n\nWays to stand out from the crowd:\n\n  * Outstanding written and oral communication skills with the curiosity to work on rare challenges.\n\n  * Experience in managing DFT Power Methodology for designs \n\n  * Experience in post-silicon debug for thermal & IR Drop\n\n  * Good understanding of technology and passionate about what you do\n\n  * Strong collaborative and interpersonal skills, specifically a proven ability to effectively guide and influence within a dynamic environment\n\n\n\n\nNVIDIA offers highly competitive salaries and a comprehensive benefits package. We have some of the most forward-thinking and talented people in the world working for us and, due to unprecedented growth, our world-class engineering teams are growing fast. If you're a creative and autonomous engineer with real passion for technology, we want to hear from you!\n\nYour base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:  \n172,500 USD \u2013 325,000 USD for Level 4; and 217,500 USD \u2013 416,000 USD for Level 5.\n\nYou will also be eligible for equity and benefits.\n\nApplications for this job will be accepted at least until November 29, 2026.\n\nThis posting is for an existing vacancy. \n\nNVIDIA uses AI tools in its recruiting processes.\n\nNVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
-      "posting_date": "2026-11-25T00:00:00",
+      "description": "NVIDIA has continuously reinvented itself over two decades. Our invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI \u2014 the next era of computing. NVIDIA is a \u201clearning machine\u201d that constantly evolves by adapting to new opportunities that are hard to solve, that only we can address, and that matter to the world. This is our life\u2019s work, to amplify human creativity and intelligence. Make the choice to join us today.\n\nDesign-for-X Engineering at NVIDIA works on groundbreaking innovations involving crafting creative solutions in AI for Chip Design and AI for Predictions in various use cases in manufacturing testing on some of the industry's most complex semiconductor chips.\n\nWhat you'll be doing:\n\n  * As a senior member in our team, you will work on innovating in the DFT Power, Thermal & Voltage Noise Methodology areas.\n\n  * This will include working on groundbreaking low power & thermal solutions for our manufacturing tests to be enabled at conditions that push the boundaries for our datacenter GPUs.\n\n  * Partner with multi-functional teams including Product Development & Power Architecture, implementing brand-new methodologies on hard-to-solve problems for improving our outgoing quality of chips.\n\n  * You will work on post-silicon data analysis for power to architect the next-gen solutions.\n\n  * In addition, you will help develop and deploy DFT methodologies for our next generation products using Applied ML & Gen AI solutions.\n\n  * Help mentor junior engineers on test designs and trade-offs including cost and quality.\n\n\n\n\nWhat we need to see:\n\n  * BSEE (or equivalent experience) with 12+, MSEE with 10+, or PhD with 6+ years of experience in DFT design & power\n\n  * Understanding of fundamental DFT topics and VLSI areas of power, timing & voltage noise\n\n  * Experience in Power Analysis, Thermal Analysis & IR Drop tools is a plus.\n\n  * Experience in application of AI for EDA-related problem-solving is a plus.\n\n  * Excellent knowledge in using statistical tools for data analysis & insights.\n\n  * Good exposure to multi-functional areas including RTL & clocks design, STA, place-n-route and power.\n\n  * Experience in Silicon debug and bring-up on the ATE or SLT platforms.\n\n  * Be able to think like a programmer so that this can be translated into action using AI Coding harnesses \n\n\n\n\nWays to stand out from the crowd:\n\n  * Outstanding written and oral communication skills with the curiosity to work on rare challenges.\n\n  * Experience in managing DFT Power Methodology for designs \n\n  * Experience in post-silicon debug for thermal & IR Drop\n\n  * Good understanding of technology and passionate about what you do\n\n  * Strong collaborative and interpersonal skills, specifically a proven ability to effectively guide and influence within a dynamic environment\n\n\n\n\nNVIDIA offers highly competitive salaries and a comprehensive benefits package. We have some of the most forward-thinking and talented people in the world working for us and, due to unprecedented growth, our world-class engineering teams are growing fast. If you're a creative and autonomous engineer with real passion for technology, we want to hear from you!\n\nYour base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:  \n172,500 USD \u2013 325,000 USD for Level 4; and 217,500 USD \u2013 416,000 USD for Level 5.\n\nYou will also be eligible for equity and benefits.\n\nApplications for this job will be accepted at least until December 20, 2026.\n\nThis posting is for an existing vacancy. \n\nNVIDIA uses AI tools in its recruiting processes.\n\nNVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+      "posting_date": "2026-12-16T00:00:00",
       "experience": "equivalent experience) with 12+, MSEE with 10+, or PhD with 6+ years of experience in DFT design & power",
       "classification": "Not Eligible",
       "reasons": [
@@ -53773,9 +53773,9 @@
       ],
       "graduation_years": [],
       "sponsorship": null,
-      "content_hash": "63ef7c6d42793c3da85a42acd6101807f2ef13bfa3ad35cf83fe6020d24d24c6",
+      "content_hash": "49898c34af0b7ae5e393d7dd4bd6939a080dcb06b3c424b1b28d91d8758a787a",
       "first_discovered": "2026-10-13T03:59:17.538936+00:00",
-      "last_seen": "2026-12-14T10:55:16.760517+00:00",
+      "last_seen": "2026-12-21T02:15:28.051659+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -53822,7 +53822,7 @@
       "sponsorship": null,
       "content_hash": "7b8e9ecb00b6aa416ca8f4d1916e1adf93c88ca81704c35a5b9d91b4469df6e4",
       "first_discovered": "2026-10-13T03:59:18.833125+00:00",
-      "last_seen": "2026-12-14T10:55:27.143352+00:00",
+      "last_seen": "2026-12-21T02:15:28.687802+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -57935,7 +57935,7 @@
       "sponsorship": null,
       "content_hash": "beafbaf2eb62a67b76f6912ba8fadcebf9c7896394d3db2fb9323fda2adab981",
       "first_discovered": "2026-10-13T04:05:28.214353+00:00",
-      "last_seen": "2026-12-19T23:42:44.509928+00:00",
+      "last_seen": "2026-12-21T02:18:25.360873+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -58007,7 +58007,7 @@
       "sponsorship": null,
       "content_hash": "abf6899dd9dbdac205e13b721bd0fb0a9f6fed9e26def881079ac58227b79fee",
       "first_discovered": "2026-10-13T04:05:32.514828+00:00",
-      "last_seen": "2026-12-19T23:42:46.920702+00:00",
+      "last_seen": "2026-12-21T02:18:27.485546+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -58544,7 +58544,7 @@
       "sponsorship": null,
       "content_hash": "c9734dce95dbc2825e9dd300efc5de26d3975a153232eb309b95448948d48b5e",
       "first_discovered": "2026-10-13T04:05:56.096736+00:00",
-      "last_seen": "2026-12-19T23:42:56.135814+00:00",
+      "last_seen": "2026-12-21T02:18:24.648290+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -62490,7 +62490,7 @@
       "sponsorship": null,
       "content_hash": "f24e44b33fdc4a2125a06b804d9f7f7d129a8e3627f2500bafc3263be3a5828e",
       "first_discovered": "2026-10-13T09:31:27.893254+00:00",
-      "last_seen": "2026-12-15T08:08:21.220726+00:00",
+      "last_seen": "2026-12-21T02:15:30.692118+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -64002,7 +64002,7 @@
       "sponsorship": null,
       "content_hash": "cc4de1db7aff776e9520a320996b15645f8a26247cb5ae9b0578100e137b5f1e",
       "first_discovered": "2026-10-13T09:34:56.388611+00:00",
-      "last_seen": "2026-12-14T10:55:39.923548+00:00",
+      "last_seen": "2026-12-21T02:15:29.447241+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -122184,7 +122184,7 @@
       "sponsorship": null,
       "content_hash": "03809fe5085c58c698880fbca6d8bb1c742a9535b6e69ad7f49898f894135de2",
       "first_discovered": "2026-11-19T08:12:57.559329+00:00",
-      "last_seen": "2026-12-20T02:34:46.725374+00:00",
+      "last_seen": "2026-12-21T02:18:26.014241+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -138100,7 +138100,7 @@
       "sponsorship": null,
       "content_hash": "b9ef8311d82efc7c885b89e78c98636ace091f6000218a9dfa08db7882ec1872",
       "first_discovered": "2026-12-06T04:02:19.491252+00:00",
-      "last_seen": "2026-12-20T02:34:52.301310+00:00",
+      "last_seen": "2026-12-21T02:18:26.741199+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -146996,7 +146996,7 @@
     },
     "NVIDIA": {
       "status": "Incomplete",
-      "last_scan": "2026-12-20T23:11:54.122410+00:00",
+      "last_scan": "2026-12-21T02:18:29.885589+00:00",
       "baseline_complete": false,
       "baseline_initialized": true,
       "recovery_pending": true
