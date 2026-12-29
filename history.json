@@ -33318,7 +33318,7 @@
       "sponsorship": null,
       "content_hash": "63b11f757d408495bd192334dd8845697ba3665302d434b8aa8d07318a9c0691",
       "first_discovered": "2026-10-13T02:52:20.497952+00:00",
-      "last_seen": "2026-12-28T18:31:40.843545+00:00",
+      "last_seen": "2026-12-29T02:13:57.082237+00:00",
       "notified_hash": "1ebc964a897334d9cda2c857e6b379d9b08a182107a363d3bd76d13b6cd81bd3",
       "notification_status": "sent",
       "delivered_at": "2026-10-13T02:52:23.651349+00:00"
@@ -35982,7 +35982,7 @@
       "sponsorship": null,
       "content_hash": "e0cd40768956851c93b6bfcf6473b3c16dcb33ad7e6fbf5c8c9f51ca5bc97442",
       "first_discovered": "2026-10-13T02:59:48.026984+00:00",
-      "last_seen": "2026-12-28T00:38:51.597512+00:00",
+      "last_seen": "2026-12-29T02:13:50.927179+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -37047,7 +37047,7 @@
       "sponsorship": null,
       "content_hash": "dbcdc8f7f67a9fcae6a178e387f617e67874d1e18787fb03bf41e123869b8187",
       "first_discovered": "2026-10-13T03:04:23.555677+00:00",
-      "last_seen": "2026-12-28T18:31:31.835188+00:00",
+      "last_seen": "2026-12-29T02:13:33.748006+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -39365,7 +39365,7 @@
       "sponsorship": null,
       "content_hash": "b759f51c1416945394e87dcd1ff0fceed85ee6c6c74d2080fdb76cc8aba9dd95",
       "first_discovered": "2026-10-13T03:05:27.455265+00:00",
-      "last_seen": "2026-12-28T18:30:53.759606+00:00",
+      "last_seen": "2026-12-29T02:13:27.723324+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -43509,7 +43509,7 @@
       "sponsorship": null,
       "content_hash": "9bfb7e966062db5e3dc7ab541943cf34270bbac0fca38b30d0f97ab8c42d4b37",
       "first_discovered": "2026-10-13T03:07:22.590930+00:00",
-      "last_seen": "2026-12-28T18:31:34.814786+00:00",
+      "last_seen": "2026-12-29T02:13:30.711113+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -62604,7 +62604,7 @@
       "sponsorship": null,
       "content_hash": "dd3332652091ce6e5538a029636db5d06bc0bb82182aad3d58e5c78f7a27eb1b",
       "first_discovered": "2026-10-13T09:32:58.308660+00:00",
-      "last_seen": "2026-12-28T18:31:05.692134+00:00",
+      "last_seen": "2026-12-29T02:13:24.792147+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -69814,7 +69814,7 @@
       "sponsorship": null,
       "content_hash": "27542c117719fcb1fc596cf61005468dd5a1ff55844eb74f6537a05d1bf9b086",
       "first_discovered": "2026-10-13T09:41:27.277585+00:00",
-      "last_seen": "2026-12-28T18:31:08.821291+00:00",
+      "last_seen": "2026-12-29T02:13:21.491058+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -78522,7 +78522,7 @@
       "sponsorship": null,
       "content_hash": "10367c0f5daea40f09cb70b4cd186571ebfcd66a2f4cb1e282bbe45004e52595",
       "first_discovered": "2026-10-13T15:59:35.260349+00:00",
-      "last_seen": "2026-12-28T00:37:39.841518+00:00",
+      "last_seen": "2026-12-29T02:13:42.788469+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -82799,7 +82799,7 @@
       "sponsorship": null,
       "content_hash": "287ce4ea09661ef09f4c870f59554b6c1dd33611f787fb69675a3a2c8c137770",
       "first_discovered": "2026-10-14T10:52:22.877067+00:00",
-      "last_seen": "2026-12-27T20:51:17.949589+00:00",
+      "last_seen": "2026-12-29T02:14:03.046769+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -101780,7 +101780,7 @@
       "sponsorship": null,
       "content_hash": "2ec62a70ad9de979f03821351d14c03871a84b815fac12de8d5d2a495cf9d0e8",
       "first_discovered": "2026-10-28T21:19:39.838710+00:00",
-      "last_seen": "2026-12-27T20:51:20.993101+00:00",
+      "last_seen": "2026-12-29T02:14:06.068270+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -102579,7 +102579,7 @@
       "sponsorship": null,
       "content_hash": "08e5e5fed7293d366f55ff4a429e412a0201be28ecfb11e3ac8f04164cc7f562",
       "first_discovered": "2026-10-29T14:32:49.136764+00:00",
-      "last_seen": "2026-12-28T00:38:45.213176+00:00",
+      "last_seen": "2026-12-29T02:13:47.880057+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -108490,7 +108490,7 @@
       "sponsorship": null,
       "content_hash": "9b9a3fb636d1be00dce8c66983652a7573178516655e191268bbb277c53559d9",
       "first_discovered": "2026-11-04T03:39:23.763088+00:00",
-      "last_seen": "2026-12-27T02:08:54.341760+00:00",
+      "last_seen": "2026-12-29T02:17:40.810216+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -118479,7 +118479,7 @@
       "sponsorship": null,
       "content_hash": "4d84402447201bdaef50ee662419d81217ade6dfe80d3016d2483b534cab22be",
       "first_discovered": "2026-11-15T08:11:22.177074+00:00",
-      "last_seen": "2026-12-27T02:08:57.666136+00:00",
+      "last_seen": "2026-12-29T02:17:44.485173+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -125752,7 +125752,7 @@
       "sponsorship": null,
       "content_hash": "d4f9eb18b708b3b1c7ee003ee51eabfccbf6ee33fbce5ca45078b0c7421a296c",
       "first_discovered": "2026-11-20T07:29:55.738896+00:00",
-      "last_seen": "2026-12-28T00:38:38.905490+00:00",
+      "last_seen": "2026-12-29T02:14:00.021074+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -125920,7 +125920,7 @@
       "sponsorship": null,
       "content_hash": "78520874b638c2ec3db328068aca6be0d4d4656caf1e548aec3c58950537f26c",
       "first_discovered": "2026-11-20T16:25:21.269810+00:00",
-      "last_seen": "2026-12-27T02:08:59.946388+00:00",
+      "last_seen": "2026-12-29T02:17:45.803255+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -127182,7 +127182,7 @@
       "sponsorship": null,
       "content_hash": "9cf2a0c774ce7963f8f2681075bc249d5d9821430dc653ca2d912e65daaf4572",
       "first_discovered": "2026-11-23T02:02:09.177525+00:00",
-      "last_seen": "2026-12-27T02:08:58.766910+00:00",
+      "last_seen": "2026-12-29T02:17:43.659496+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -131230,7 +131230,7 @@
       "sponsorship": null,
       "content_hash": "6399f7802cfd1764818405c9bbd9c9838068d0cd974388578c62902e4da308f9",
       "first_discovered": "2026-11-26T12:52:04.129178+00:00",
-      "last_seen": "2026-12-28T18:31:02.695951+00:00",
+      "last_seen": "2026-12-29T02:13:09.784036+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -135062,7 +135062,7 @@
       "sponsorship": null,
       "content_hash": "8a1fea7844165be1c32e3d22cd749216365a2864638c01d0697423ff1cf7d558",
       "first_discovered": "2026-12-03T13:44:01.963798+00:00",
-      "last_seen": "2026-12-28T07:38:10.314365+00:00",
+      "last_seen": "2026-12-29T02:13:54.103382+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -136641,7 +136641,7 @@
       "sponsorship": null,
       "content_hash": "564e10336598c357db6923fa25d480a149142721766a25b0c6222fa203295ae5",
       "first_discovered": "2026-12-04T17:46:45.918441+00:00",
-      "last_seen": "2026-12-27T02:09:08.462422+00:00",
+      "last_seen": "2026-12-29T02:17:47.209782+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -146287,7 +146287,7 @@
       "sponsorship": null,
       "content_hash": "0ea0fc0edc816f54d5e606cd8d18fa679be06bf9a16273f979162e6c56434057",
       "first_discovered": "2026-12-19T01:33:33.010207+00:00",
-      "last_seen": "2026-12-28T18:33:20.425683+00:00",
+      "last_seen": "2026-12-29T02:13:36.747543+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -146310,7 +146310,7 @@
       "sponsorship": null,
       "content_hash": "57160c2f8af92d3981f5ab2d9bf0652ae13bdedef13152865c96b57d645b7369",
       "first_discovered": "2026-12-19T01:33:41.069695+00:00",
-      "last_seen": "2026-12-27T02:10:57.331718+00:00",
+      "last_seen": "2026-12-29T02:13:39.822225+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -147179,7 +147179,7 @@
       "sponsorship": null,
       "content_hash": "a893dbadeae64978ca198d5b082b754472b4039ad5fd108efdcd7a62b4dc6773",
       "first_discovered": "2026-12-22T01:36:15.823641+00:00",
-      "last_seen": "2026-12-28T18:31:43.801920+00:00",
+      "last_seen": "2026-12-29T02:13:15.539078+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -148642,6 +148642,28 @@
       "notified_hash": "b8846ecb43121d947a6b40247703d58b796a823901de4e697ef80efe90600cab",
       "notification_status": "sent",
       "delivered_at": "2026-12-29T02:13:06.167395+00:00"
+    },
+    "Microsoft:1970393557138088": {
+      "company": "Microsoft",
+      "job_id": "1970393557138088",
+      "title": "Software Engineer II",
+      "location": "Redmond, WA,US, United States",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138088?domain=microsoft.com",
+      "description": "Develop and maintain test software and core test content to verify product functionality, collaborating with senior engineers and cross-functional teams. Monitor production yield data, implement continuous test enhancements, and participate in root cause analysis to ensure product quality. Architect and deploy manufacturing test methodologies and frameworks, focusing on reusability and support for new technologies. Improve test effectiveness and efficiency by minimizing test loops, enhancing test coverage, and removing non-value elements from processes. Document processes, procedures, and responsibilities, ensuring clear communication and alignment with internal and external partners. Collaborate with factory, NPI, and development teams to integrate new tools, automation, and resolve issues across test stages. Bachelor's Degree in Computer Science or related technical field AND 2+ years technical engineering experience with coding in languages including, but not limited to, C, C++, C#, Java, JavaScript, or Python. OR equivalent experience. These requirements include but are not limited to the following specialized security screenings: 2+ years of experience writing code in C#. 2+ years of experience in working with Azure Technologies. Experience with Performing Troubleshooting using Troubleshooting Tools including but not limited to WinDBG, Visual Studio Debugger, Windows Event Logs, KQL, SQL. Experience with AI Based Software Development Tools including but limited to GitHub Copilot, Visual Studio/VS Code Agent Mode, Building/Enhancing Agents with Custom Prompts/Tool Integration.",
+      "posting_date": "2026-12-28T19:39:39",
+      "experience": "s Degree in Computer Science or related technical field AND 2+ years technical engineering experience with coding in languages including, but not li; t limited to the following specialized security screenings: 2+ years of experience writing code in C#;  2+ years of experience in working with Azure Technologies",
+      "classification": "Not Eligible",
+      "reasons": [
+        "Excluded level II or higher"
+      ],
+      "graduation_years": [],
+      "sponsorship": null,
+      "content_hash": "6dcd8d67eb6f23583791d219f84ed8c8ab40a102ed354f622dd7f843e636d200",
+      "first_discovered": "2026-12-29T02:13:18.550084+00:00",
+      "last_seen": "2026-12-29T02:13:18.550097+00:00",
+      "notified_hash": null,
+      "notification_status": "pending",
+      "delivered_at": null
     }
   },
   "sources": {
@@ -148667,15 +148689,15 @@
       "recovery_pending": true
     },
     "NVIDIA": {
-      "status": "Failed",
-      "last_scan": "2026-12-28T18:33:11.999097+00:00",
+      "status": "Incomplete",
+      "last_scan": "2026-12-29T02:18:47.366087+00:00",
       "baseline_complete": false,
       "baseline_initialized": true,
       "recovery_pending": true
     },
     "Microsoft": {
       "status": "Incomplete",
-      "last_scan": "2026-12-28T18:38:24.192286+00:00",
+      "last_scan": "2026-12-29T02:19:07.956395+00:00",
       "baseline_complete": false,
       "baseline_initialized": true,
       "recovery_pending": true
