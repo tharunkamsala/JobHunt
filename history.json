@@ -33916,7 +33916,7 @@
       "sponsorship": null,
       "content_hash": "2847267e5ca31e1fd36427b0fc28ab0a88bd7789422b98f5b9d66c75a670f973",
       "first_discovered": "2026-10-13T02:52:50.220139+00:00",
-      "last_seen": "2026-12-31T06:40:07.309647+00:00",
+      "last_seen": "2026-12-31T15:12:51.892565+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -35773,7 +35773,7 @@
       "sponsorship": null,
       "content_hash": "aba5627b6cf30a8577d57efbdb25c71b268a6525f11a548b508e81dbd3b2f469",
       "first_discovered": "2026-10-13T02:59:43.436045+00:00",
-      "last_seen": "2026-12-31T06:39:40.855575+00:00",
+      "last_seen": "2026-12-31T15:14:21.002734+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -35981,7 +35981,7 @@
       "sponsorship": null,
       "content_hash": "e0cd40768956851c93b6bfcf6473b3c16dcb33ad7e6fbf5c8c9f51ca5bc97442",
       "first_discovered": "2026-10-13T02:59:48.026984+00:00",
-      "last_seen": "2026-12-31T06:39:32.409393+00:00",
+      "last_seen": "2026-12-31T15:14:41.994615+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -41260,7 +41260,7 @@
       "sponsorship": null,
       "content_hash": "dc228cab6f46ca94dcc010e4e09917c787705e4bf6cd6c26e9b522662c940f6c",
       "first_discovered": "2026-10-13T03:06:20.066558+00:00",
-      "last_seen": "2026-12-29T23:09:56.882947+00:00",
+      "last_seen": "2026-12-31T15:15:30.189788+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -42830,7 +42830,7 @@
       "sponsorship": null,
       "content_hash": "203c54259e7606ed1249ac7f181d0e5ed216e0f278a8c16c01b5a4d853a0bacb",
       "first_discovered": "2026-10-13T03:07:01.917000+00:00",
-      "last_seen": "2026-12-29T23:09:36.977847+00:00",
+      "last_seen": "2026-12-31T15:15:27.233513+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -44683,7 +44683,7 @@
       "sponsorship": null,
       "content_hash": "bcc1870730d3753fa35f9fad4955b559d9fbf748104fe540088f0ed968e586df",
       "first_discovered": "2026-10-13T03:07:52.301863+00:00",
-      "last_seen": "2026-12-30T11:36:02.230480+00:00",
+      "last_seen": "2026-12-31T15:15:33.201801+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -62626,7 +62626,7 @@
       "sponsorship": null,
       "content_hash": "b1ce1d9b0179bf5020c4a7283442e1be061f00b651c5e2d4361fe58292d23cee",
       "first_discovered": "2026-10-13T09:33:01.613808+00:00",
-      "last_seen": "2026-12-31T06:37:03.334021+00:00",
+      "last_seen": "2026-12-31T15:13:00.884259+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -64884,7 +64884,7 @@
       "sponsorship": null,
       "content_hash": "a283cfbc842fc89f14d30b6b3aabec86462f44a6c42082291e383bd912c1204b",
       "first_discovered": "2026-10-13T09:35:54.530591+00:00",
-      "last_seen": "2026-12-30T18:43:16.564379+00:00",
+      "last_seen": "2026-12-31T15:14:26.969694+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -72795,7 +72795,7 @@
       "sponsorship": null,
       "content_hash": "8dda6f23df5b94fb1ccabc20d9473b67f9cb4312adadea9afc86108560897ab9",
       "first_discovered": "2026-10-13T15:54:29.097391+00:00",
-      "last_seen": "2026-12-30T18:43:13.340674+00:00",
+      "last_seen": "2026-12-31T15:14:24.072134+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -72888,7 +72888,7 @@
       "sponsorship": null,
       "content_hash": "e054d513d7d7d349284916671550505f9725853e9beb7ffef6c6600705b700c2",
       "first_discovered": "2026-10-13T15:54:53.138092+00:00",
-      "last_seen": "2026-12-31T06:33:37.065738+00:00",
+      "last_seen": "2026-12-31T15:13:49.106935+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -77427,7 +77427,7 @@
       "sponsorship": null,
       "content_hash": "321d9d2748c3aabac68d9288cf522015cd71d414a118f827c306becb676fa484",
       "first_discovered": "2026-10-13T15:58:57.568600+00:00",
-      "last_seen": "2026-12-31T06:38:38.052487+00:00",
+      "last_seen": "2026-12-31T15:14:04.090984+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -77519,7 +77519,7 @@
       "sponsorship": null,
       "content_hash": "508d48ce811e3d65ec8e425f1ef4700430f342921cdf0596031fe6a5e65ffd90",
       "first_discovered": "2026-10-13T15:59:00.668030+00:00",
-      "last_seen": "2026-12-31T06:39:22.763688+00:00",
+      "last_seen": "2026-12-31T15:13:58.102327+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -78521,7 +78521,7 @@
       "sponsorship": null,
       "content_hash": "10367c0f5daea40f09cb70b4cd186571ebfcd66a2f4cb1e282bbe45004e52595",
       "first_discovered": "2026-10-13T15:59:35.260349+00:00",
-      "last_seen": "2026-12-31T06:37:21.504581+00:00",
+      "last_seen": "2026-12-31T15:13:20.453413+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -79512,7 +79512,7 @@
       "sponsorship": null,
       "content_hash": "f32fcb870e78f64fd24ce81b68c8c925722dc774111341387f79d8f6ef16fda1",
       "first_discovered": "2026-10-13T16:00:16.048077+00:00",
-      "last_seen": "2026-12-31T06:37:18.157458+00:00",
+      "last_seen": "2026-12-31T15:14:01.119540+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -82470,7 +82470,7 @@
       "sponsorship": null,
       "content_hash": "71802eded81dc07422a6d7a755bd1b5e2647f169cfeb1549b3b3557d97317fee",
       "first_discovered": "2026-10-14T05:40:12.459787+00:00",
-      "last_seen": "2026-12-31T06:32:13.792713+00:00",
+      "last_seen": "2026-12-31T15:14:52.591250+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -82728,7 +82728,7 @@
       "sponsorship": null,
       "content_hash": "01788d6b66ffc1241a95db02ba60221f6d9a13ea503bedebe202392c10adfa54",
       "first_discovered": "2026-10-14T10:49:48.831551+00:00",
-      "last_seen": "2026-12-31T06:32:20.284963+00:00",
+      "last_seen": "2026-12-31T15:14:55.606276+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -83427,7 +83427,7 @@
       "sponsorship": null,
       "content_hash": "67dc8d8095056703c9aaafe3c019e8a5f56c0d502a048d2978be53eb0871ce15",
       "first_discovered": "2026-10-14T19:53:40.599110+00:00",
-      "last_seen": "2026-12-29T23:09:20.205500+00:00",
+      "last_seen": "2026-12-31T15:15:36.247113+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -86052,7 +86052,7 @@
       "sponsorship": null,
       "content_hash": "6c4d35536214447bab7b87fd5311d35c80386a617dec17dd606c5217361a71ff",
       "first_discovered": "2026-10-15T22:55:02.799862+00:00",
-      "last_seen": "2026-12-31T06:32:07.315725+00:00",
+      "last_seen": "2026-12-31T15:14:49.582267+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -91926,7 +91926,7 @@
       "sponsorship": null,
       "content_hash": "bc28ebd627b33c98bbe37c5268dc3c868bb76f4b5c75183bb9e27ef414bc951e",
       "first_discovered": "2026-10-19T21:57:58.173201+00:00",
-      "last_seen": "2026-12-31T06:39:06.208637+00:00",
+      "last_seen": "2026-12-31T15:12:06.590962+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -95399,7 +95399,7 @@
       "sponsorship": null,
       "content_hash": "b96ff768a2b3a1dcd67f97e6012bfc10bd623859f779c0be636963077830c281",
       "first_discovered": "2026-10-22T07:50:46.790309+00:00",
-      "last_seen": "2026-12-31T06:31:33.041413+00:00",
+      "last_seen": "2026-12-31T15:13:03.879824+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -97478,7 +97478,7 @@
       "sponsorship": null,
       "content_hash": "2caa3463cdd985f95fc9bbf66d21f6c2b105373f37bcd4bf71416c5f3cb49cb3",
       "first_discovered": "2026-10-23T22:29:25.070164+00:00",
-      "last_seen": "2026-12-31T06:39:46.947462+00:00",
+      "last_seen": "2026-12-31T15:14:10.119365+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -97550,7 +97550,7 @@
       "sponsorship": null,
       "content_hash": "d5734546166ce2d9c8ca88ed4f8ff309e1f4597df442087007d8e90e73c99369",
       "first_discovered": "2026-10-24T00:59:03.108031+00:00",
-      "last_seen": "2026-12-30T18:43:19.568686+00:00",
+      "last_seen": "2026-12-31T15:14:29.999269+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -99121,7 +99121,7 @@
       "sponsorship": null,
       "content_hash": "45f05ea58c7a01ef86b32e220490a39ca59c8d70223918866a75e63fcc78644a",
       "first_discovered": "2026-10-26T23:39:47.078320+00:00",
-      "last_seen": "2026-12-31T06:31:18.844185+00:00",
+      "last_seen": "2026-12-31T15:13:52.118813+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -99514,7 +99514,7 @@
       "sponsorship": null,
       "content_hash": "14cd9ef291bc8750c5cca48521dc203f68ad696c59a07e22d368bd3607bd67ed",
       "first_discovered": "2026-10-27T08:34:00.330596+00:00",
-      "last_seen": "2026-12-30T18:41:38.357315+00:00",
+      "last_seen": "2026-12-31T15:12:20.265443+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -99537,7 +99537,7 @@
       "sponsorship": null,
       "content_hash": "7fc82dbdfe2855532d8945105986905dc5ccc369ce133ede7b55742788daede3",
       "first_discovered": "2026-10-27T08:34:07.928763+00:00",
-      "last_seen": "2026-12-30T18:41:41.318142+00:00",
+      "last_seen": "2026-12-31T15:12:23.249846+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -102579,7 +102579,7 @@
       "sponsorship": null,
       "content_hash": "08e5e5fed7293d366f55ff4a429e412a0201be28ecfb11e3ac8f04164cc7f562",
       "first_discovered": "2026-10-29T14:32:49.136764+00:00",
-      "last_seen": "2026-12-31T06:39:25.957902+00:00",
+      "last_seen": "2026-12-31T15:14:39.003174+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -103900,7 +103900,7 @@
       "sponsorship": null,
       "content_hash": "21552eeb769132b16e82437a953b8a2e6ec591db094e6ceabe9936fd6fc6c611",
       "first_discovered": "2026-10-30T18:52:21.112438+00:00",
-      "last_seen": "2026-12-31T06:43:00.471588+00:00",
+      "last_seen": "2026-12-31T15:15:04.596474+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -105152,7 +105152,7 @@
       "sponsorship": null,
       "content_hash": "57dd9413c2ba21f5767f164dbf74c171791cac7a87d4082e14a8a0ef6179f94b",
       "first_discovered": "2026-10-31T08:37:18.768881+00:00",
-      "last_seen": "2026-12-31T00:23:35.812827+00:00",
+      "last_seen": "2026-12-31T15:11:42.728191+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -107651,7 +107651,7 @@
       "sponsorship": null,
       "content_hash": "7609afc61d029fdb8c7a44940200532c0bbd70136947f928fefae4a811f42016",
       "first_discovered": "2026-11-03T18:02:12.012558+00:00",
-      "last_seen": "2026-12-31T06:39:15.611575+00:00",
+      "last_seen": "2026-12-31T15:12:17.313712+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -110043,7 +110043,7 @@
       "sponsorship": null,
       "content_hash": "89294ca46a3a411263d08f74be7cbfd47f9123f4488263178130882ae727da9f",
       "first_discovered": "2026-11-05T07:35:38.757855+00:00",
-      "last_seen": "2026-12-31T06:38:44.196122+00:00",
+      "last_seen": "2026-12-31T15:13:23.438709+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -112193,7 +112193,7 @@
       "sponsorship": null,
       "content_hash": "d20b8ef68958974dad9ad1447eebacb42187b1a5e40508d3f450c0f2de6f35e9",
       "first_discovered": "2026-11-07T02:40:14.822276+00:00",
-      "last_seen": "2026-12-31T06:40:01.308344+00:00",
+      "last_seen": "2026-12-31T15:14:13.343286+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -112685,7 +112685,7 @@
       "sponsorship": null,
       "content_hash": "20cc6031e3f5cb9dd887fe8c70de24f85a21a82f18f2266cedd59f46233a396b",
       "first_discovered": "2026-11-07T19:53:19.086414+00:00",
-      "last_seen": "2026-12-31T06:31:44.888664+00:00",
+      "last_seen": "2026-12-31T15:13:06.844202+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -112801,7 +112801,7 @@
       "sponsorship": null,
       "content_hash": "cd618e0071bee291f66f0ee70d587be81449e107ff0360758d23a6bfaabaaad8",
       "first_discovered": "2026-11-08T16:40:25.589899+00:00",
-      "last_seen": "2026-12-31T06:32:35.345438+00:00",
+      "last_seen": "2026-12-31T15:15:07.639947+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -115102,7 +115102,7 @@
       "sponsorship": null,
       "content_hash": "da07b4a2bd079f38ecd525bbbbfa73f6a26bf964a0c1b0802bc6bdc92044f7f8",
       "first_discovered": "2026-11-11T09:40:08.999398+00:00",
-      "last_seen": "2026-12-31T00:15:53.158901+00:00",
+      "last_seen": "2026-12-31T15:13:41.441785+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -116929,7 +116929,7 @@
       "sponsorship": null,
       "content_hash": "fa5155807e86a5a0f6cdfcfd6e25841f66ee5e5e38734a54fce0a090aff01881",
       "first_discovered": "2026-11-13T09:46:49.919507+00:00",
-      "last_seen": "2026-12-31T00:15:05.459280+00:00",
+      "last_seen": "2026-12-31T15:14:18.045990+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -117941,7 +117941,7 @@
       "sponsorship": null,
       "content_hash": "01ec034153504a712c0b959f0dae6bca06608892fae7d3fd908de9b6e1e83e22",
       "first_discovered": "2026-11-14T10:44:20.746613+00:00",
-      "last_seen": "2026-12-31T06:36:52.037607+00:00",
+      "last_seen": "2026-12-31T15:12:57.933140+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -121390,7 +121390,7 @@
       "sponsorship": null,
       "content_hash": "ea641a4696e581c7f82a80d41eb31b9daea9e0d838b20ab48a7cdae00c50d60c",
       "first_discovered": "2026-11-18T18:15:34.439091+00:00",
-      "last_seen": "2026-12-31T06:33:43.348809+00:00",
+      "last_seen": "2026-12-31T15:13:46.057347+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -125752,7 +125752,7 @@
       "sponsorship": null,
       "content_hash": "d4f9eb18b708b3b1c7ee003ee51eabfccbf6ee33fbce5ca45078b0c7421a296c",
       "first_discovered": "2026-11-20T07:29:55.738896+00:00",
-      "last_seen": "2026-12-31T06:40:16.366800+00:00",
+      "last_seen": "2026-12-31T15:14:32.969591+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -126925,7 +126925,7 @@
       "sponsorship": null,
       "content_hash": "343ba761bafe06428ec6d077eb0c7091ae878ded2b64a9cecb793a57fb40898b",
       "first_discovered": "2026-11-21T03:49:59.848587+00:00",
-      "last_seen": "2026-12-31T06:37:38.674129+00:00",
+      "last_seen": "2026-12-31T15:12:11.220965+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -128872,7 +128872,7 @@
       "sponsorship": null,
       "content_hash": "efffdb1c238f64b36b4a962ef9bc21058d5f6ed573712c493ff9e72f61b70d11",
       "first_discovered": "2026-11-24T17:53:53.708846+00:00",
-      "last_seen": "2026-12-31T06:36:48.808059+00:00",
+      "last_seen": "2026-12-31T15:12:48.943180+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -128895,7 +128895,7 @@
       "sponsorship": null,
       "content_hash": "6b625eb684ce308bb2d2e05f05926f251754c1426efb909d49c1417210ed519a",
       "first_discovered": "2026-11-24T17:54:01.701165+00:00",
-      "last_seen": "2026-12-31T06:36:35.401093+00:00",
+      "last_seen": "2026-12-31T15:12:38.250728+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -129079,7 +129079,7 @@
       "sponsorship": null,
       "content_hash": "9414a1dff49a0b1286c269b3fc9dbe0dcbc9b3020cfa7fc2ed2863e1d3307f66",
       "first_discovered": "2026-11-24T18:01:01.973247+00:00",
-      "last_seen": "2026-12-31T06:36:43.306618+00:00",
+      "last_seen": "2026-12-31T15:12:43.077744+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -129102,7 +129102,7 @@
       "sponsorship": null,
       "content_hash": "3484f7b5ba727aa012cf37e99f39299fbf9146ed5592b618bb2c46502a14d7bc",
       "first_discovered": "2026-11-24T18:01:06.956517+00:00",
-      "last_seen": "2026-12-31T06:36:57.665117+00:00",
+      "last_seen": "2026-12-31T15:12:45.880682+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -129524,7 +129524,7 @@
       "sponsorship": null,
       "content_hash": "d8d2b3d024e339d274f05c3c07a83079179e2d3140347444f40fd90cede5db09",
       "first_discovered": "2026-11-25T01:52:53.730212+00:00",
-      "last_seen": "2026-12-31T00:23:51.038334+00:00",
+      "last_seen": "2026-12-31T15:11:51.615060+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -131230,7 +131230,7 @@
       "sponsorship": null,
       "content_hash": "6399f7802cfd1764818405c9bbd9c9838068d0cd974388578c62902e4da308f9",
       "first_discovered": "2026-11-26T12:52:04.129178+00:00",
-      "last_seen": "2026-12-31T06:40:13.250171+00:00",
+      "last_seen": "2026-12-31T15:15:13.571900+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -133870,7 +133870,7 @@
       "sponsorship": "Sponsor and guide automation, deployment frameworks, release validation, and observability that benefit multiple services",
       "content_hash": "ab60b3fb68e891e5d0739aee6d4a768a1530d5c5f588fbae006375f71cf6ae02",
       "first_discovered": "2026-12-02T11:09:15.465868+00:00",
-      "last_seen": "2026-12-31T00:23:44.698947+00:00",
+      "last_seen": "2026-12-31T15:11:48.873576+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -135062,7 +135062,7 @@
       "sponsorship": null,
       "content_hash": "8a1fea7844165be1c32e3d22cd749216365a2864638c01d0697423ff1cf7d558",
       "first_discovered": "2026-12-03T13:44:01.963798+00:00",
-      "last_seen": "2026-12-31T06:39:37.713789+00:00",
+      "last_seen": "2026-12-31T15:14:44.977666+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -135944,7 +135944,7 @@
       "sponsorship": null,
       "content_hash": "e92b35c4ce5e7b6778d255b5538fc053c3ba5606f3919a81f4cb7d142b0170bf",
       "first_discovered": "2026-12-04T08:41:51.327045+00:00",
-      "last_seen": "2026-12-31T00:23:40.251792+00:00",
+      "last_seen": "2026-12-31T15:11:45.589723+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -138031,7 +138031,7 @@
       "sponsorship": null,
       "content_hash": "5b6d91995d335f7ff90569f9a5bab96d233c63da10d8f5b1758a3d795ce0ce78",
       "first_discovered": "2026-12-05T16:52:42.626755+00:00",
-      "last_seen": "2026-12-31T00:24:08.913480+00:00",
+      "last_seen": "2026-12-31T15:12:03.597730+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -138146,7 +138146,7 @@
       "sponsorship": null,
       "content_hash": "e4519f6318992dc54873c7fa5587b418066f8dd180bfcf1320db3544fb15bb08",
       "first_discovered": "2026-12-06T04:16:05.577593+00:00",
-      "last_seen": "2026-12-31T00:23:55.055405+00:00",
+      "last_seen": "2026-12-31T15:11:54.870015+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -140019,7 +140019,7 @@
       "sponsorship": null,
       "content_hash": "8d2128125cad9650f2cb927f044db39c0b1d0150a93529439db718e831435823",
       "first_discovered": "2026-12-08T14:44:09.932619+00:00",
-      "last_seen": "2026-12-31T06:38:28.268646+00:00",
+      "last_seen": "2026-12-31T15:15:10.534502+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -140138,7 +140138,7 @@
       "sponsorship": null,
       "content_hash": "a59cce7f20d1b80559f254ad2f3dd76ba25d00fd995577c88de08091b2bf2dee",
       "first_discovered": "2026-12-09T01:06:36.388578+00:00",
-      "last_seen": "2026-12-31T00:24:02.978083+00:00",
+      "last_seen": "2026-12-31T15:12:00.759331+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -140162,7 +140162,7 @@
       "sponsorship": null,
       "content_hash": "7af65a6c8dcb109a2fae7b1a2c40464953101fc08c0104e052b31c5f1e527de2",
       "first_discovered": "2026-12-09T01:06:46.073404+00:00",
-      "last_seen": "2026-12-31T06:38:34.616964+00:00",
+      "last_seen": "2026-12-31T15:12:35.297062+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -140186,7 +140186,7 @@
       "sponsorship": null,
       "content_hash": "3296c56994ff903828de5bf920bacbca4e3905abdfd333d2b60dcab361e19d1c",
       "first_discovered": "2026-12-09T01:06:53.236028+00:00",
-      "last_seen": "2026-12-30T18:42:19.010935+00:00",
+      "last_seen": "2026-12-31T15:11:57.601721+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -140233,7 +140233,7 @@
       "sponsorship": null,
       "content_hash": "d8f81dd8484c68e59ee0dd878bf74440d99871f3fd8a44eb1eb9cf0d7d0b9149",
       "first_discovered": "2026-12-09T01:08:23.639491+00:00",
-      "last_seen": "2026-12-31T06:43:03.598470+00:00",
+      "last_seen": "2026-12-31T15:15:01.588719+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -140257,7 +140257,7 @@
       "sponsorship": null,
       "content_hash": "3d0956615118c896bd17abcc301b46d5bd7f15a98ea9a4af8ddda2d7cdf05c37",
       "first_discovered": "2026-12-09T01:09:52.942609+00:00",
-      "last_seen": "2026-12-31T06:38:14.260698+00:00",
+      "last_seen": "2026-12-31T15:13:17.504336+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -140348,7 +140348,7 @@
       "sponsorship": null,
       "content_hash": "d13cdf3a0af653d785d476d515179a7e0245a4e5c829334eea6fc35a2c502100",
       "first_discovered": "2026-12-09T01:18:15.803258+00:00",
-      "last_seen": "2026-12-29T23:11:15.578239+00:00",
+      "last_seen": "2026-12-31T15:15:24.296625+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -141088,7 +141088,7 @@
       "sponsorship": null,
       "content_hash": "190e8aedc0b0cc147c5302378e801ac2bef330804a713b0b466e17e4efaa6834",
       "first_discovered": "2026-12-10T03:55:04.101481+00:00",
-      "last_seen": "2026-12-31T06:31:25.420921+00:00",
+      "last_seen": "2026-12-31T15:13:38.491038+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -141156,7 +141156,7 @@
       "sponsorship": null,
       "content_hash": "6c0416e4b9b36365ede07e7781fdc2afe7391aa7a522511b40d5da05c879acea",
       "first_discovered": "2026-12-10T03:59:01.215765+00:00",
-      "last_seen": "2026-12-31T06:32:23.650884+00:00",
+      "last_seen": "2026-12-31T15:14:58.675235+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -141202,7 +141202,7 @@
       "sponsorship": null,
       "content_hash": "fd0e5eba6881717e4798a58bb8f1767f39e3d0b6c0a88fa6048581e8da71a754",
       "first_discovered": "2026-12-10T04:00:58.514438+00:00",
-      "last_seen": "2026-12-31T06:32:29.087978+00:00",
+      "last_seen": "2026-12-31T15:13:35.554384+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -141629,7 +141629,7 @@
       "sponsorship": null,
       "content_hash": "f473c25d6b1ed6d61aaedabaa0e6b1be2617758b111d7d1e6bc8651b1350fc7e",
       "first_discovered": "2026-12-10T19:10:15.005129+00:00",
-      "last_seen": "2026-12-31T00:24:12.656656+00:00",
+      "last_seen": "2026-12-31T15:12:32.258568+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -141677,7 +141677,7 @@
       "sponsorship": null,
       "content_hash": "0c5bfb9d7a0c5227836b1c48b87ae9c453c4cc2ef27841aaf698c9e017f4d2bf",
       "first_discovered": "2026-12-10T19:16:52.642442+00:00",
-      "last_seen": "2026-12-31T06:38:20.173000+00:00",
+      "last_seen": "2026-12-31T15:14:35.933267+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -142461,7 +142461,7 @@
       "sponsorship": null,
       "content_hash": "095908ad5f4050f9dff72b403343b355d60148cf16996f7f5a19394a0a2ca93b",
       "first_discovered": "2026-12-12T03:09:26.184925+00:00",
-      "last_seen": "2026-12-31T06:33:58.815179+00:00",
+      "last_seen": "2026-12-31T15:13:55.092371+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -142555,7 +142555,7 @@
       "sponsorship": null,
       "content_hash": "cac9370eb2edd0e908d52265421a93a4bd8ca5292cfc83d41354fdb810f99729",
       "first_discovered": "2026-12-12T18:23:40.408305+00:00",
-      "last_seen": "2026-12-31T06:36:01.858437+00:00",
+      "last_seen": "2026-12-31T15:13:09.880528+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -144307,7 +144307,7 @@
       "sponsorship": null,
       "content_hash": "808a806576889529f6e60795d62d56fa29e36e82ed56004662dc0f2367d4f0c6",
       "first_discovered": "2026-12-16T22:46:02.601933+00:00",
-      "last_seen": "2026-12-29T23:09:52.011251+00:00",
+      "last_seen": "2026-12-31T15:15:21.240366+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -144330,7 +144330,7 @@
       "sponsorship": null,
       "content_hash": "dfc968273371626cdc3161d25ee049abf6c2647f2baeb1187b7d1a2d0d91ccb0",
       "first_discovered": "2026-12-16T22:46:13.778153+00:00",
-      "last_seen": "2026-12-31T06:34:35.740603+00:00",
+      "last_seen": "2026-12-31T15:12:14.243059+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -144977,7 +144977,7 @@
       "sponsorship": null,
       "content_hash": "a93f63c42b41979c24d74196799df47a82f5be79c1e253833cc0e74aa9eae82b",
       "first_discovered": "2026-12-17T03:03:36.603584+00:00",
-      "last_seen": "2026-12-31T06:38:04.890868+00:00",
+      "last_seen": "2026-12-31T15:12:54.850495+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -145911,7 +145911,7 @@
       "sponsorship": null,
       "content_hash": "df3791fd137d934e882cd7b1a6276f694debf247bf3f9d4780f5629fda7af0bb",
       "first_discovered": "2026-12-18T12:55:36.727546+00:00",
-      "last_seen": "2026-12-30T18:41:47.313004+00:00",
+      "last_seen": "2026-12-31T15:12:29.247298+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -145935,7 +145935,7 @@
       "sponsorship": null,
       "content_hash": "c815abf320cdb6019a8574d3cdb56c635178946baef56db1a7986e755ea06b5e",
       "first_discovered": "2026-12-18T12:55:49.579383+00:00",
-      "last_seen": "2026-12-31T00:24:24.381809+00:00",
+      "last_seen": "2026-12-31T15:12:26.217820+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -145983,7 +145983,7 @@
       "sponsorship": null,
       "content_hash": "f06c280fa2a5a75a67a425b0ec06db92199de6610826aef1d4c970d0c614355e",
       "first_discovered": "2026-12-18T12:58:08.041634+00:00",
-      "last_seen": "2026-12-31T00:19:24.886450+00:00",
+      "last_seen": "2026-12-31T15:14:07.118286+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -146166,7 +146166,7 @@
       "sponsorship": null,
       "content_hash": "e17e2bd68286a37790361dbad8ffff67e06f6f13af4b45a06deae5740b7c1b26",
       "first_discovered": "2026-12-18T22:18:51.818243+00:00",
-      "last_seen": "2026-12-31T06:37:12.947331+00:00",
+      "last_seen": "2026-12-31T15:13:14.480229+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -146287,7 +146287,7 @@
       "sponsorship": null,
       "content_hash": "0ea0fc0edc816f54d5e606cd8d18fa679be06bf9a16273f979162e6c56434057",
       "first_discovered": "2026-12-19T01:33:33.010207+00:00",
-      "last_seen": "2026-12-31T06:38:53.888718+00:00",
+      "last_seen": "2026-12-31T15:13:29.503185+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -146310,7 +146310,7 @@
       "sponsorship": null,
       "content_hash": "57160c2f8af92d3981f5ab2d9bf0652ae13bdedef13152865c96b57d645b7369",
       "first_discovered": "2026-12-19T01:33:41.069695+00:00",
-      "last_seen": "2026-12-31T06:38:59.850516+00:00",
+      "last_seen": "2026-12-31T15:13:32.505950+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -146333,7 +146333,7 @@
       "sponsorship": null,
       "content_hash": "ae49b3720bc5e04238fb60bd856bd7384bd48d4c47fc88f63bc0b86c9af8f386",
       "first_discovered": "2026-12-19T01:33:51.188613+00:00",
-      "last_seen": "2026-12-31T06:38:50.315737+00:00",
+      "last_seen": "2026-12-31T15:13:26.472912+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -147179,7 +147179,7 @@
       "sponsorship": null,
       "content_hash": "a893dbadeae64978ca198d5b082b754472b4039ad5fd108efdcd7a62b4dc6773",
       "first_discovered": "2026-12-22T01:36:15.823641+00:00",
-      "last_seen": "2026-12-31T06:37:06.694938+00:00",
+      "last_seen": "2026-12-31T15:15:16.566975+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -148638,7 +148638,7 @@
       "sponsorship": null,
       "content_hash": "b8846ecb43121d947a6b40247703d58b796a823901de4e697ef80efe90600cab",
       "first_discovered": "2026-12-29T02:13:04.688007+00:00",
-      "last_seen": "2026-12-29T17:53:01.896370+00:00",
+      "last_seen": "2026-12-31T15:11:39.562886+00:00",
       "notified_hash": "b8846ecb43121d947a6b40247703d58b796a823901de4e697ef80efe90600cab",
       "notification_status": "sent",
       "delivered_at": "2026-12-29T02:13:06.167395+00:00"
@@ -149052,7 +149052,7 @@
     },
     "Microsoft": {
       "status": "Restricted",
-      "last_scan": "2026-12-31T06:44:02.102800+00:00",
+      "last_scan": "2026-12-31T15:18:41.519673+00:00",
       "baseline_complete": false,
       "baseline_initialized": true,
       "recovery_pending": true
