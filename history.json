@@ -55301,7 +55301,7 @@
       "sponsorship": null,
       "content_hash": "8e874c6b704c362f5de5e160d3978e5aeaee5b89a7b8164d96f1704158d32408",
       "first_discovered": "2026-10-13T04:01:36.842814+00:00",
-      "last_seen": "2026-12-29T22:58:19.331620+00:00",
+      "last_seen": "2027-01-01T18:01:08.930224+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -55373,7 +55373,7 @@
       "sponsorship": null,
       "content_hash": "0be03bca2d56e197242ab4f168fabd8f4ca3a2cf07998c15f6511b3d55ae6880",
       "first_discovered": "2026-10-13T04:01:44.176173+00:00",
-      "last_seen": "2026-12-29T22:59:49.963452+00:00",
+      "last_seen": "2027-01-01T18:01:09.509634+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -55466,7 +55466,7 @@
       "sponsorship": null,
       "content_hash": "d3b1243e1f0bb2150dc588f354bec20d279ff6af950f723b2d054ff85f346e1c",
       "first_discovered": "2026-10-13T04:01:49.765776+00:00",
-      "last_seen": "2026-12-29T22:59:55.615246+00:00",
+      "last_seen": "2027-01-01T18:01:10.293139+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -56481,7 +56481,7 @@
       "sponsorship": null,
       "content_hash": "43aa3e5fa1345480d615170d811449894d474144208865d1dd626ae88cb2e7a1",
       "first_discovered": "2026-10-13T04:03:20.822304+00:00",
-      "last_seen": "2026-12-29T22:59:46.466125+00:00",
+      "last_seen": "2027-01-01T18:01:08.307349+00:00",
       "notified_hash": null,
       "notification_status": "pending",
       "delivered_at": null
@@ -149379,7 +149379,7 @@
     },
     "NVIDIA": {
       "status": "Incomplete",
-      "last_scan": "2027-01-01T10:03:27.744414+00:00",
+      "last_scan": "2027-01-01T18:01:12.593250+00:00",
       "baseline_complete": false,
       "baseline_initialized": true,
       "recovery_pending": true
